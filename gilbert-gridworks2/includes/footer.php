@@ -1,7 +1,7 @@
 </main>
 <footer class="gg-footer">
   <div class="container">
-    &copy; 2026 Gilbert Gridworks, a fictional studio by Colwyn Gilbert.
+    &copy; 2026 Gilbert Gridworks
     Fonts by <a href="https://fonts.google.com" target="_blank" rel="noopener">Google Fonts</a>.
   </div>
 </footer>
